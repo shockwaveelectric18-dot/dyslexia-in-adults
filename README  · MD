@@ -1,0 +1,55 @@
+# Dyslexia in Adults: SEO Landing Page
+
+A single-page, luxury and animated article targeting the keyword **"dyslexia symptoms adults"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | The full page: 1,800+ word article, styling, animations and scripts in one file |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | XML sitemap with the page and its images |
+| `README.md` | This guide |
+
+## Before you publish
+
+The domain `https://onlineadhdscreening.com/dyslexia-in-adults/` is used as a placeholder base URL. Replace it with your real page URL in:
+
+1. `index.html`: `<link rel="canonical">`, `og:url`, and the `mainEntityOfPage` value in the Article JSON-LD
+2. `sitemap.xml`: the `<loc>` value
+3. `robots.txt`: the `Sitemap:` line (this must point to where `sitemap.xml` is actually hosted)
+
+Upload `robots.txt` and `sitemap.xml` to the **root** of your domain. Then submit the sitemap in Google Search Console.
+
+## SEO setup
+
+- **Primary keyword:** dyslexia symptoms adults (used in the title, meta description, H1, H2s, intro and FAQs)
+- One `<h1>`, then a clear `h2` and `h3` hierarchy
+- Title under 60 characters and a meta description of about 155 characters
+- Article and FAQPage structured data (JSON-LD)
+- Responsive images with descriptive `alt` text, `srcset`, `width` and `height` attributes, and lazy loading below the fold
+- Sticky table of contents and reading progress bar
+
+## The "Go Here" link
+
+The anchor text **Go Here** appears **once**, in the **second paragraph** of the article, and links to:
+
+`https://www.olliedx.com/resources/dyslexia-in-adults`
+
+No other link to that URL exists anywhere in the page, schema or sitemap.
+
+## Images
+
+All images are loaded over HTTPS from Unsplash. Each one has an `onerror` fallback that swaps in an elegant gold-and-navy placeholder, so a visitor never sees a broken image icon. Please open the page once and confirm that each image matches its `alt` text. If you prefer to self-host, download the images, place them in an `images/` folder and update the `src` and `srcset` values.
+
+## Design notes
+
+- Palette: midnight navy, champagne gold and warm ivory
+- Fonts: Playfair Display (headings) and Lexend (body, chosen for readability)
+- Animations: scroll reveals, shimmering gold headline, floating hero image, hover effects, animated checklist meter
+- Animations switch off automatically for visitors who prefer reduced motion
+- No phone number and no call buttons
+
+## Disclaimer
+
+The content is for general information only and is not medical advice.
